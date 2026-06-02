@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+/*universal reset*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.XUCcOxgtjZFxC6Qc9Sf8fwHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-attachment: fixed;
+}
+#mainHeader{
+text-align: center;
+background: linear-gradient(to right,red,yellow);
+padding: 30px;
+}
+nav{
+    background:burlywood;
+    padding: 20px;
+    text-align: center;
+}
+nav ul{
+    list-style: none;
+}
+nav li{
+    display: inline-block;
+    margin: 10px;
+    padding: 5px;
+}
+a :link{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    color: brown;
+}
+a:active{
+    color: yellow;
+}
+#welcomebanner{
+background: violet;
+color: aliceblue;
+padding: 10px;
+text-align: center;
+}
+.highlight{
+            background-color:yellow;
+            font-weight:bold;
+            padding:3px;
+        }
+
+        /* =========================
+           Section Header
+        ========================= */
+        .section-header{
+            background:linear-gradient(to right,#0066cc,#00ccff);
+            color:white;
+            padding:12px;
+            margin-top:20px;
+        }
+
+        /* =========================
+           Event Cards
+        ========================= */
+        .eventCard{
+            background:rgba(255,255,255,0.85);
+            border:2px solid #333;
+            padding:20px;
+            margin:20px;
+            border-radius:10px;
+        }
+
+        /* =========================
+           Typography
+        ========================= */
+        h2{
+            color:#003366;
+        }
+
+        h3,p{
+            margin-top:10px;
+        }
+
+        .description{
+            text-align:justify;
+            text-transform:capitalize;
+            letter-spacing:1px;
+            line-height:1.8;
+        }
+        .gallery{
+            width:180px;
+            height:120px;
+            border:3px solid #333;
+            border-radius:5px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        th,td{
+            border:1px solid #ccc;
+            padding:10px;
+            text-align:center;
+        }
+
+        tr:nth-child(even){
+            background:#f2f2f2;
+        }
+
+        th{
+            background:#007BFF;
+            color:white;
+        }
+
+        /* =========================
+           Form Styles
+        ========================= */
+        form{
+            background:white;
+            width:90%;
+            max-width:700px;
+            margin:20px auto;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input,
+        textarea,
+        select{
+            width:100%;
+            padding:10px;
+            margin-bottom:15px;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus{
+            outline:3px solid orange;
+        }
+
+        button{
+            background:#007BFF;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+
+        /* =========================
+           Multi Column News
+        ========================= */
+        .newsArticle{
+            background:white;
+            padding:20px;
+            margin:20px;
+            column-count:2;
+            column-gap:30px;
+            column-rule:1px solid gray;
+        }
+
+        /* =========================
+           Flex Layout
+        ========================= */
+        .container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        /* Hidden vs None */
+        .hiddenBox{
+            visibility:hidden;
+        }
+
+        .removedBox{
+            display:none;
+        }
+
+        footer{
+            text-align:center;
+            background:#003366;
+            color:white;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        /* =========================
+           Responsive Design
+        ========================= */
+        @media screen and (max-width:768px){
+
+            nav li{
+                display:block;
+            }
+
+            .container{
+                flex-direction:column;
+            }
+
+            .gallery{
+                width:120px;
+                height:80px;
+            }
+
+            h1{
+                font-size:24px;
+            }
+
+            p{
+                font-size:14px;
+            }
+
+            .newsArticle{
+                column-count:1;
+            }
+        }
+
+
+</style>
+</head>
+<body>
+    <h1 id="mainHeader" style="color: red;">Local community Event Portal</h1>
+    <!--navigation-->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#news">News</a></li>
+        </ul>
+    </nav>
+
+    <!-- Welcome banner-->
+     <div id="welcomeBanner">
+        WELCOME Resident!
+        <span style="color:red;font-weight:bold;">
+            Special Offer: Free Registration for First-Time Participants!
+        </span>
+     </div>
+      <!-- Home -->
+    <section id="home">
+        <h2 class="section-header">Community Overview</h2>
+
+        <div class="eventCard">
+            <p class="description">
+                The local community portal helps residents stay informed
+                about events, volunteer programs, cultural activities,
+                sports meets, educational workshops and more.
+            </p>
+
+            <p class="highlight">
+                Early Registration Open Now!
+            </p>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events">
+        <h2 class="section-header">Upcoming Events</h2>
+
+        <div class="container">
+
+            <div class="eventCard">
+                <h3>Music Festival</h3>
+                <p>Live performances from local artists.</p>
+            </div>
+
+            <div class="eventCard">
+                <h3>Food Carnival</h3>
+                <p>Enjoy local and international cuisines.</p>
+            </div>
+
+            <div class="eventCard">
+                <h3>Sports Meet</h3>
+                <p>Fun competitions for all age groups.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery">
+        <h2 class="section-header">Event Gallery</h2>
+
+        <table>
+
+            <tr>
+                <th>Image</th>
+                <th>Caption</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="https://media.istockphoto.com/id/1806011581/photo/overjoyed-happy-young-people-dancing-jumping-and-singing-during-concert-of-favorite-group.jpg?s=612x612&w=0&k=20&c=cMFdhX403-yKneupEN-VWSfFdy6UWf1H0zqo6QBChP4="
+                         class="gallery"
+                         alt="Music Festival"
+                         title="Music Festival">
+                </td>
+                <td>Music Festival</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJvU3Q1FBYv_fyBFrRg2DlA9ph86gQa7LlKA&s"
+                         class="gallery"
+                         alt="Food Carnival"
+                         title="Food Carnival">
+                </td>
+                <td>Food Carnival</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="https://jd-institute-of-fashion-technology.b-cdn.net/wp-content/uploads/2023/07/Sports-Meet-United-The-Campus-Through-Indoor-and-Outdoor-Games-30.jpg"
+                         class="gallery"
+                         alt="Sports Meet"
+                         title="Sports Meet">
+                </td>
+                <td>Sports Meet</td>
+            </tr>
+
+        </table>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+        <h2 class="section-header">Event Registration</h2>
+
+        <form>
+
+            <input type="text"
+                   placeholder="Enter Full Name">
+
+            <input type="email"
+                   placeholder="Enter Email">
+
+            <select>
+                <option>Select Event</option>
+                <option>Music Festival</option>
+                <option>Food Carnival</option>
+                <option>Sports Meet</option>
+            </select>
+
+            <textarea rows="4"
+                      placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+    </section>
+
+    <!-- News Article -->
+    <section id="news">
+        <h2 class="section-header">Community Bulletin</h2>
+
+        <div class="newsArticle">
+            The city council has announced several new community initiatives
+            including environmental awareness campaigns, neighborhood clean-up
+            drives, cultural celebrations, and youth development workshops.
+            Residents are encouraged to participate and contribute ideas that
+            improve local services and strengthen community engagement.
+            Upcoming programs include health camps, educational seminars,
+            technology awareness sessions, and volunteer opportunities aimed at
+            promoting civic responsibility and social well-being.
+        </div>
+    </section>
+
+    <!-- Hidden vs Display None Example -->
+    <div class="hiddenBox">
+        Hidden using visibility:hidden
+    </div>
+
+    <div class="removedBox">
+        Hidden using display:none
+    </div>
+
+    <footer>
+        © 2026 Local Community Event Portal
+    </footer>
+</body>
+</html>
